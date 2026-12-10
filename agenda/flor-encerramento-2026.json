@@ -92,7 +92,7 @@
       "n": 4,
       "id": "flor-2026-12-11-04",
       "data": "2026-12-10",
-      "hora_humaita": "19:00",
+      "hora_humaita": "publicado",
       "tipo": "imagem",
       "titulo": "Agradecimento: Deputado Fausto Júnior",
       "imagens": [
@@ -106,7 +106,9 @@
           "y": 0.62
         }
       ],
-      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_04.jpg"
+      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_04.jpg",
+      "media_id": "18392941642227884",
+      "story_id": "18114266243579881"
     },
     {
       "n": 5,
