@@ -32,7 +32,7 @@
       "n": 2,
       "id": "flor-2026-12-11-02",
       "data": "2026-12-10",
-      "hora_humaita": "12:30",
+      "hora_humaita": "publicado",
       "tipo": "imagem",
       "titulo": "Agradecimento: Prefeitura + prévia da prestação de contas",
       "imagens": [
@@ -56,7 +56,8 @@
           "y": 0.62
         }
       ],
-      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_02.jpg"
+      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_02.jpg",
+      "media_id": "18425622397087604"
     },
     {
       "n": 3,
