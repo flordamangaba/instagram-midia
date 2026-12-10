@@ -26,7 +26,8 @@
         }
       ],
       "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_01.jpg",
-      "media_id": "18133186159842597"
+      "media_id": "18133186159842597",
+      "story_publicado": true
     },
     {
       "n": 2,
@@ -57,13 +58,14 @@
         }
       ],
       "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_02.jpg",
-      "media_id": "18425622397087604"
+      "media_id": "18425622397087604",
+      "story_publicado": true
     },
     {
       "n": 3,
       "id": "flor-2026-12-11-03",
       "data": "2026-12-10",
-      "hora_humaita": "15:00",
+      "hora_humaita": "publicado",
       "tipo": "imagem",
       "titulo": "Agradecimento: Alexandre Perote",
       "imagens": [
@@ -82,7 +84,9 @@
           "y": 0.62
         }
       ],
-      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_03.jpg"
+      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_03.jpg",
+      "media_id": "17947895934384137",
+      "story_id": "18147570346610208"
     },
     {
       "n": 4,
@@ -271,7 +275,8 @@
           "y": 0.62
         }
       ],
-      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_08.jpg"
+      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_08.jpg",
+      "story_publicado": true
     },
     {
       "n": 9,
@@ -312,7 +317,8 @@
           "y": 0.62
         }
       ],
-      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_09.jpg"
+      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_09.jpg",
+      "story_publicado": true
     },
     {
       "n": 10,
