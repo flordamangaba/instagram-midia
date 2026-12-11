@@ -463,7 +463,7 @@
       "n": 16,
       "id": "flor-2026-12-11-16",
       "data": "2026-12-11",
-      "hora_humaita": "11:00",
+      "hora_humaita": "publicado",
       "tipo": "imagem",
       "titulo": "Agradecimento: Mídia e Marketing",
       "imagens": [
@@ -482,7 +482,9 @@
           "y": 0.6
         }
       ],
-      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_16.jpg"
+      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_16.jpg",
+      "media_id": "18120486791039624",
+      "story_id": "18115660712139373"
     }
   ]
 }
