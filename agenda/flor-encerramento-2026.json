@@ -114,7 +114,7 @@
       "n": 5,
       "id": "flor-2026-12-12-05",
       "data": "2026-12-11",
-      "hora_humaita": "10:00",
+      "hora_humaita": "publicado",
       "tipo": "carrossel",
       "titulo": "Agradecimento: Apoiadores culturais",
       "imagens": [
@@ -171,7 +171,9 @@
           "y": 0.72
         }
       ],
-      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_05.jpg"
+      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_05.jpg",
+      "media_id": "18394220833227536",
+      "story_id": "18462043567192473"
     },
     {
       "n": 6,
