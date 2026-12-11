@@ -179,7 +179,7 @@
       "n": 6,
       "id": "flor-2026-12-12-06",
       "data": "2026-12-11",
-      "hora_humaita": "12:30",
+      "hora_humaita": "publicado",
       "tipo": "carrossel",
       "titulo": "Agradecimento: Parcerias 2026",
       "imagens": [
@@ -209,7 +209,9 @@
           "y": 0.62
         }
       ],
-      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_06.jpg"
+      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_06.jpg",
+      "media_id": "18019637549755280",
+      "story_id": "18100556399148565"
     },
     {
       "n": 7,
