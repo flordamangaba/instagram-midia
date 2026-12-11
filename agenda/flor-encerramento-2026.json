@@ -217,7 +217,7 @@
       "n": 7,
       "id": "flor-2026-12-12-07",
       "data": "2026-12-11",
-      "hora_humaita": "15:00",
+      "hora_humaita": "publicado",
       "tipo": "carrossel",
       "titulo": "Agradecimento: Prestadores de serviços",
       "imagens": [
@@ -249,7 +249,9 @@
           "y": 0.62
         }
       ],
-      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_07.jpg"
+      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_07.jpg",
+      "media_id": "17924878428541064",
+      "story_id": "18178624588494587"
     },
     {
       "n": 8,
