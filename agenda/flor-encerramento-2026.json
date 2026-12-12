@@ -417,7 +417,7 @@
       "n": 13,
       "id": "flor-2026-12-13-13",
       "data": "2026-12-12",
-      "hora_humaita": "15:00",
+      "hora_humaita": "publicado",
       "tipo": "carrossel",
       "titulo": "Homenagem: Obrigado, Presidente!",
       "imagens": [
@@ -437,7 +437,9 @@
           "y": 0.62
         }
       ],
-      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_13.jpg"
+      "story": "https://raw.githubusercontent.com/flordamangaba/instagram-midia/main/midia/2026-12-flor/story_13.jpg",
+      "media_id": "18207830836335450",
+      "story_id": "18123691966751447"
     },
     {
       "n": 14,
